@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <title>Redirecting…</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <base target="_top">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <style>
+    html, body { height:100%; margin:0; }
+    body { display:flex; align-items:center; justify-content:center; font-family: system-ui, "Microsoft JhengHei"; }
+    .wrap { text-align:center; padding:24px; }
+    .btn { display:inline-block; margin-top:12px; padding:10px 16px; border-radius:10px; text-decoration:none; border:1px solid #ddd; }
+  </style>
+  <script>
+    (function () {
+      const links = [
+        "https://www.surveycake.com/s/RrLVn",
+        "https://www.surveycake.com/s/e2Bp6",
+        "https://www.surveycake.com/s/vxLm6",
+        "https://www.surveycake.com/s/r09m3"
+      ];
+      const pickRandom = (arr) => arr[Math.floor(Math.random() * arr.length)];
+      const target = pickRandom(links);
+      const go = () => location.replace(target);
+      if (document.visibilityState === 'prerender') {
+        document.addEventListener('visibilitychange', () => { if (!document.hidden) go(); });
+      } else {
+        go();
+      }
+    })();
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <div>即將前往問卷頁面，請稍候…</div>
+    <a class="btn" href="https://www.surveycake.com/s/RrLVn" target="_top">若未自動跳轉，請點此</a>
+  </div>
+</body>
+</html>
